@@ -1,0 +1,12 @@
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{font-family:'DM Sans',-apple-system,sans-serif;background:#0B0B0B;color:#F0EDE6;line-height:1.6}
+::selection{background:#E8C547;color:#0B0B0B}
+a{color:inherit;text-decoration:none}
+input::placeholder,textarea::placeholder{color:#4A4640}
+textarea{resize:none}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes cardIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shimmer{0%,100%{opacity:1}50%{opacity:0.5}}
